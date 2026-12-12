@@ -1,0 +1,10 @@
+file=open("demo.txt","r+")
+data=file.read()
+print(data)
+file.close()
+
+file=open("demo.txt","r+")
+file.write("avinash")
+data=file.read()
+print(data)
+file.close()

@@ -1,0 +1,16 @@
+file=open("demo.txt","a+")
+file.write(" welcome")
+file.close()
+
+file=open("demo.txt","a+")
+data=file.read()
+print(data)
+file.close()
+
+file=open("demo.txt","a+")
+data1=file.read()
+print(data1)
+file.write(" and you are from america")
+data=file.read()
+print(data)
+file.close()
